@@ -1,6 +1,6 @@
 Title: Where Claude Code keeps its memory
-Date: 2026-12-29 10:00
-Modified: 2026-12-29 10:00
+Date: 2026-12-24 10:00
+Modified: 2026-12-24 10:00
 Category: posts
 Tags: dotfiles, Claude Code, AI, automation, hooks, bash
 Slug: where-claude-keeps-its-memory
